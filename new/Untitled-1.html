@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<head>
+    <title>
+    WATSNEXT
+    </title>
+</head>
+<style>
+    @keyframes fadeInPage {
+        from {
+            opacity: 0;
+            transform: translateY(10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        animation: fadeInPage 1s ease-out forwards;
+        margin: 0;
+        min-height: 100vh;
+        background: rgb(0, 0, 0);
+        color: red;
+        font-family: "fantasy";
+        text-align: left;
+        overflow-x: hidden;
+        position: relative;
+    }
+
+    .bg-layer {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        overflow: hidden;
+        opacity: 0.95;
+    }
+
+    .ambient-image {
+        position: absolute;
+        display: block;
+        border-radius: 18px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        opacity: 0.14;
+        filter: grayscale(1) contrast(1.2) brightness(0.9);
+        box-shadow: 0 0 30px rgba(255, 255, 255, 0.06);
+        will-change: transform;
+    }
+
+    .page-shell {
+        position: relative;
+        z-index: 1;
+    }
+
+    .page {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 100vh;
+        padding: 40px 80px;
+        box-sizing: border-box;
+        gap: 40px;
+    }
+
+    .content {
+        flex: 1;
+        max-width: 60%;
+    }
+
+    .WATSNEXT {
+        color: red;
+        font-family: "fantasy";
+        font-size: clamp(4rem, 9vw, 12rem);
+        letter-spacing: 12px;
+        margin: 0 0 10px;
+        text-align: center;
+    }
+
+    .normal {
+        color: rgb(126, 0, 0);
+        font-family: "fantasy";
+        font-size: 20px;
+        text-align: left;
+        margin: 0 0 20px;
+        line-height: 1.5;
+    }
+    div#album {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+        margin-left: auto;
+        margin-top: -200px;
+    }
+
+    #music {
+        position: fixed;
+        left: -9999px;
+        top: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .floating-card {
+        padding: 15px;
+        border-radius: 12px;
+        width: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .floating-card img {
+        display: block;
+        margin: 0 auto;
+        max-width: 500px;
+        width: 100%;
+        height: auto;
+    }
+
+    .floating-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+    }
+    .wtv {
+        margin-top: -250px;
+    }
+</style>
+<body>
+    <div class="bg-layer" id="bg-layer" aria-hidden="true"></div>
+
+    <div class="page-shell">
+        <h1 class="WATSNEXT" style="margin-top: 10px;">WATSNEXT</h1>
+
+        <div class="page">
+        <!-- first row -->
+            <div class="content" style="margin-top: -200px;">
+                <h2 class="normal">An album by bunii</h2>
+                <p class="normal">Bunii (born Niccolo Terre) is an up and coming self produced, LA-based indie artist. Influenced by midwest emo, jazz, and math rock, his sound captures themes of self discovery and personal reflection.</p>
+                <p class="normal">The album WATSNEXT is a collection of songs that explore the journey of self-discovery and the challenges of navigating through life. With its unique blend of genres and introspective lyrics, WATSNEXT is a must-listen for anyone seeking a fresh perspective on the human experience.</p>
+                <ol class="normal">
+                    <li>Track 1: "COYOTES"</li>
+                    <li>Track 2: "THE ANOMALY ON RODAYO"</li>
+                    <li>Track 3: "TETHERED"</li>
+                    <li>Track 4: "HARANA"</li>
+                    <li>Track 5: "I SEE DEAD PEOPLE"</li>
+                    <li>Track 6: "BIG DAN TEAGUE KILLED"</li>
+                    <li>Track 7: "MAYARI"</li>
+                </ol>
+            </div>
+
+            <div id="album" class="floating-card">
+                <img src="https://i.pinimg.com/736x/38/31/0c/38310c0ff0420d9e5b7d8118aae5f14d.jpg" alt="WATSNEXT" width="500" height="500">
+            </div>
+
+        </div>
+
+        <!-- Second row -->
+         <div class="wtv">
+        <div class="page row-right" style="padding:40px 80px 120px;">
+            <div id="album2" class="floating-card" style="margin-right:20px;">
+                <img src="https://i.pinimg.com/736x/b9/b1/5b/b9b15bf52d6ea12c74f0e147e1fc2839.jpg" alt="WATSNEXT-2" width="360" height="360">
+            </div>
+
+            <div class="content" style="max-width:50%; text-align:right;">
+                <h2 class="normal">More from bunii</h2>
+                <p class="normal">Explore deeper cuts and B-sides that continue the themes of introspection and growth, blending experimental textures with melodic songwriting.</p>
+                <p class="normal">The teen bedroom guitarist reached 100,000 monthly listeners while totally independent. As he chases rock stardom, he’s keeping his family close.</p>
+                <p class="normal">He’s an 18-year-old LA-based indie/alternative artist, born Niccolo Terre. He came up through SoundCloud and the online indie scene, initially teaching himself FL Studio and later moving heavily into guitar-based music. His sound pulls from Midwest emo, math rock, jazz, pop-punk, and alternative rock</p>
+            </div>
+        </div>
+        </div>
+
+        <div class="bg-layer" id="bg-layer" aria-hidden="true"></div>
+
+ <audio id="bg-audio" src="bunii.mp3" loop muted autoplay style="display:none;"></audio>
+
+<script>
+    const audio = document.getElementById('bg-audio');
+
+    // Try to start muted playback immediately (browsers allow this)
+    audio.play().catch(err => {
+        console.log('Autoplay was blocked, will start on click instead:', err);
+    });
+
+    // On first click anywhere, unmute and make sure it's playing
+    document.body.addEventListener('click', function() {
+        audio.muted = false;
+        audio.volume = 0.5; // 50%, adjust as you like
+        audio.play();
+    }, { once: true });
+</script>
+    <script>
+        const imageSources = [
+            "https://i.pinimg.com/736x/e3/39/82/e33982554c7baf390b7d9ada09bd5016.jpg",
+            "https://i.pinimg.com/736x/d6/20/ae/d620ae3fa6575691d521907529a60ce5.jpg",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWjhcJVkQi6L0e6BDl6z6mxMDLVxOqZbK6Ga1oeCm6wzcJt42S8EMuy7aFdi5epmpxSTCkig9RoGqm9FhVsZe6PDc43iXsJYNX4wWVhw69&s=10",
+            "https://i.scdn.co/image/ab67616d0000b2731708bed3e9d10c6fd34e34ac",
+            "https://i.pinimg.com/736x/38/31/0c/38310c0ff0420d9e5b7d8118aae5f14d.jpg",
+            "https://i.pinimg.com/736x/75/d8/d8/75d8d8f68031abb6a57eb54e44c0c4e5.jpg",
+            "https://i.pinimg.com/736x/5b/1a/42/5b1a428cfd556705ea69795e01e527fe.jpg",
+            "https://i.pinimg.com/736x/21/f0/a6/21f0a61e8bde96a28e40b16ee0036d1c.jpg",
+            "https://i.pinimg.com/736x/9a/2e/3b/9a2e3b76d9f4f8fabc4c94d6df73f211.jpg"
+        ];
+
+        const fixedPlacements = [
+            { left: "8%", top: "12%", width: 230, height: 180, rotate: -12, driftX: -18, speed: 0.08 },
+            { left: "64%", top: "18%", width: 260, height: 200, rotate: 10, driftX: 18, speed: 0.12 },
+            { left: "18%", top: "46%", width: 210, height: 160, rotate: 8, driftX: -8, speed: 0.10 },
+            { left: "72%", top: "55%", width: 280, height: 220, rotate: -6, driftX: 22, speed: 0.15 },
+            { left: "42%", top: "66%", width: 240, height: 190, rotate: 12, driftX: -12, speed: 0.11 },
+            { left: "12%", top: "78%", width: 220, height: 170, rotate: -8, driftX: 10, speed: 0.09 },
+            { left: "58%", top: "82%", width: 260, height: 200, rotate: 9, driftX: -16, speed: 0.13 },
+            { left: "84%", top: "40%", width: 200, height: 150, rotate: -14, driftX: 12, speed: 0.10 },
+            { left: "30%", top: "8%", width: 180, height: 140, rotate: 6, driftX: 8, speed: 0.07 },
+            { left: "52%", top: "44%", width: 190, height: 145, rotate: -10, driftX: -10, speed: 0.09 }
+        ];
+
+        const bgLayer = document.getElementById('bg-layer');
+
+        if (bgLayer) {
+            fixedPlacements.forEach((placement, index) => {
+                const image = document.createElement('div');
+                const source = imageSources[index % imageSources.length];
+
+                image.className = 'ambient-image';
+                image.style.left = placement.left;
+                image.style.top = placement.top;
+                image.style.width = `${placement.width}px`;
+                image.style.height = `${placement.height}px`;
+                image.style.backgroundImage = `url('${source}')`;
+                image.style.transform = `rotate(${placement.rotate}deg)`;
+                image.dataset.speed = placement.speed;
+                image.dataset.driftX = placement.driftX;
+                image.dataset.rotate = placement.rotate;
+                bgLayer.appendChild(image);
+            });
+
+            const updateParallax = () => {
+                const scrollY = window.scrollY;
+                const ambientImages = document.querySelectorAll('.ambient-image');
+
+                ambientImages.forEach((item, index) => {
+                    const speed = Number(item.dataset.speed || 0.08);
+                    const driftX = Number(item.dataset.driftX || 0);
+                    const rotate = Number(item.dataset.rotate || 0);
+                    const offsetY = scrollY * speed;
+                    const offsetX = driftX + Math.sin((scrollY + index * 120) * 0.004) * 12;
+
+                    item.style.transform = `translate(${offsetX}px, ${offsetY}px) rotate(${rotate}deg)`;
+                });
+            };
+
+            updateParallax();
+            window.addEventListener('scroll', updateParallax, { passive: true });
+            window.addEventListener('resize', updateParallax);
+        }
+    </script>
+</body>
+</html>
